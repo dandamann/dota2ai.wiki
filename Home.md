@@ -1,1 +1,1 @@
-Welcome to the dota2ai wiki!
+This is just an empty page :)
